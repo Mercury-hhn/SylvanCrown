@@ -1,61 +1,85 @@
 <div align="center">
 
-# SylvanCrown
+# SylvanCrown · 精灵远征
 
-**Stylized Isometric Action-Roguelike Design Architecture (GDD V3.7) & 3D Visual Prototyping Lab**
+**HD-2D 斜俯视动作肉鸽 · 原创精灵协同捕捉 · Boss 部位破坏与四季动态世界**
 
-[![Godot 4](https://img.shields.io/badge/Godot-4.7-18181B?style=flat-square&logo=godotengine&logoColor=478CBF)](https://godotengine.org/)
 [![Unity](https://img.shields.io/badge/Unity-Windows_Standalone-18181B?style=flat-square&logo=unity&logoColor=FFFFFF)](https://unity.com/)
-[![GDD](https://img.shields.io/badge/GDD-V3.7_(23_Chapters)-059669?style=flat-square)](#)
-[![Showcase](https://img.shields.io/badge/Type-Design_&_Visual_Showcase-2563EB?style=flat-square)](#)
+[![HD-2D](https://img.shields.io/badge/Art_Style-HD--2D_3D_Terrain_+_Pixel_Sprite-059669?style=flat-square)](#)
+[![Build](https://img.shields.io/badge/Prototype-v27_Playable_Build-2563EB?style=flat-square)](#)
+[![GDD](https://img.shields.io/badge/Design_Doc-GDD_V3.7_(23_Chapters)-18181B?style=flat-square)](#)
 
 </div>
 
-> **Showcase Notice**：本仓库为原创动作肉鸽项目 **SylvanCrown** 的设计体系与 3D 视觉原型展示仓库，完整工程资产与 23 章设计总纲保持私有维护。
+> **项目说明**：本仓库为原创单机动作肉鸽游戏 **SylvanCrown（精灵远征）** 的实机画面与玩法设计展示仓库（完整工程资产与 23 章设计文档私有维护）。以下所有截图均为 Windows PC 实机运行截图。
 
 ---
 
-## Visual Direction: Concept to 3D Engine Slice
+## 一、项目简介
 
-探索 **AI 辅助美术方向定调 → 风格化 3D 台地地形与斜俯视镜头落地** 的独立开发管线。下方展示了从森林水车概念原画到 **Godot 4.7** 实时 3D 渲染场景的视觉对照验证：
+**SylvanCrown** 是一款采用 **HD-2D 美术表现（3D 立体台地地形 + 原创像素角色/精灵贴片 + 动态光影）** 的 Windows PC 单人斜俯视动作肉鸽游戏。
 
-| Concept Art Direction (Painterly Forest Mill) | Real-Time 3D Isometric Scene (Godot 4.7 Render) |
+游戏以 **「主角动作手感为核心、原创精灵协同捕捉与构筑、Boss 多部位破坏与高回报掉落」** 为核心设计支柱：玩家在 15–25 分钟的一局远征中，穿梭于随四季动态变化的森林台地与地下水晶洞穴，通过技能变异、装备词条、遗物与随行精灵拼出完整流派，直面森林与洞穴两大守关巨兽。
+
+---
+
+## 二、实机游戏画面预览
+
+### 1. HD-2D 大世界探索与动态四季气候
+
+<p align="center">
+  <img src="assets/02-four-seasons-waterfall.png" alt="瀑布回廊四季动态气候实机四宫格" width="98%" />
+  <br/>
+  <sub><strong>动态四季与天气系统（瀑布回廊实机对照）</strong>：同一场景实时演绎「春·晴·昼 / 夏·晴·昼 / 秋·风·黄昏 / 冬·雪·昼」四套光照色调、落叶/飘雪粒子与水面反射氛围。</sub>
+</p>
+
+| 林缘入口 · 精灵牧场（春季晴昼） | 溪谷木桥 · 树屋神龛（冬雪与屋顶镂空穿透） |
 | :---: | :---: |
-| ![Concept Art](assets/forest-mill-concept.png) | ![Godot 4 3D Render](assets/forest-overlook-3d.png) |
+| ![林缘入口与精灵牧场](assets/01-spirit-pasture-spring.png) | ![冬雪溪谷木桥与树屋](assets/03-winter-shrine-bridge.png) |
+
+### 2. 地下水晶洞穴探索与野生精灵捕捉
+
+<p align="center">
+  <img src="assets/04-crystal-cave-capture.png" alt="水晶梯田洞穴探索与野生精灵捕捉" width="96%" />
+  <br/>
+  <sub><strong>水晶梯田实机画面</strong>：地下洞穴生态、可交互遗迹机关、破韧失衡反馈与「控血停手捕捉野生精灵（如野生·霜芽鹿）」实时引导。</sub>
+</p>
+
+### 3. 双 Boss 实战：韧性条、技能预警与多部位破坏掉落
+
+| 森林 Boss「森冠巨兽」：三部位破坏（晶冠 / 苔甲 / 荚核） | 洞穴 Boss「雷岩守卫」：部位破坏（雷核 / 尖塔 / 炉心）与灼烧连携 |
+| :---: | :---: |
+| ![森冠巨兽部位破坏实机](assets/05-forest-boss-partbreak.png) | ![雷岩守卫部位破坏实机](assets/06-cave-boss-partbreak.png) |
 
 ---
 
-## Core Design Pillars (GDD V3.7)
+## 三、核心玩法与系统详解
 
-SylvanCrown 是一款面向 Windows PC 平台的 **单人斜俯视动作肉鸽 + 原创精灵协同构筑** 游戏（单局 15–25 分钟，8–12 房间 + Boss 终局考验）：
+### 1. 主角核心动作战斗系统
+- **完整动作与资源循环**：围绕近战/远程实时走位打造完整键鼠战斗手感——包含闪避（无敌帧）、二段跳、格挡（独立耐力条）、三主动技能槽（如旋风斩、烈火剑气、破晓十字斩）与充能终结技，所有伤害与构筑成败聚焦于主角操作。
+- **韧性破防与受击反馈**：敌人与 Boss 具备独立韧性条，重击与特定精灵战技可快速削减韧性，打空后触发「破韧震击·目标失衡」硬直窗口，带来高爆发输出节奏。
 
-```mermaid
-flowchart LR
-    BUILD["3-Axis Hero Build<br/>3 Classes · 60 Skills / 120 Mutations · Affix Sets"] --> COMBAT["Real-Time Isometric Combat<br/>Free-Rotate Camera + Skill Combos"]
-    SPIRIT["15 Original Spirits<br/>Support Buffs + 0-MP Independent Active Skills"] -->|"Apply Elemental Status"| COMBAT
-    COMBAT -->|"Hero Triggers Elemental Reaction"| BOSS["Boss & Toughness Break<br/>High-Impact Build Payoff"]
-    BOSS --> META["Meta Progression & Challenge Modes<br/>One-Life / Custom Challenge Rules"]
-```
+### 2. Boss 多部位破坏与策略博弈
+- **独立部位血条与战局改写**：两大关底 Boss 均设计了 3 个可破坏部位（如森冠巨兽的「共鸣晶冠 / 苔甲 / 荚核」、雷岩守卫的「蓄雷晶核 / 尖塔 / 炉心」）。
+- **破坏即削弱 + 专属掉落**：击破特定部位不仅会实时削弱 Boss 对应杀招（例如破坏共鸣晶冠后地根缠缚冷却 +60% 且不再生成束缚藤蔓；破坏蓄雷晶核后雷链脉冲前摇 +45%、伤害 -22%），还会直接掉落稀有锻造素材（如【裂纹共鸣晶冠】、【高压蓄雷晶核】）。
 
-### Key System Highlights
+### 3. 原创精灵收集、捕捉与元素连携
+- **控血捕捉机制**：大世界与洞穴中分布多生态野生精灵（火绒蜥、霜芽鹿、雾羽锦等），玩家可通过轻击将其血量压低至 30% 停手捕捉，收集精灵样本并纳入图鉴与养成队列。
+- **主辅协同不抢镜**：保留 1 只随行 + 2 只待命配置；辅助型精灵提供治疗、护盾与增益，攻击型精灵拥有不消耗主角 MP 的独立冷却附加战技，且严格遵循「精灵施加元素异常 → 主角命中触发元素反应（如火绒灵契·灼烧触发）」的协同规则。
 
-| System | Design Architecture |
-| --- | --- |
-| **Protagonist-First Combat** | 确立清晰的伤害归属铁律：主角承担核心输出与构筑成长（职业、技能、装备、遗物四维叠加），彻底避免召唤物抢镜与手感稀释 |
-| **Spirit Synergy & 0-MP Skills** | 15 只原创精灵（12 基础 + 3 攻击型：范围清怪 / 异常施加 / 破韧），攻击型精灵拥有独立冷却且不消耗主角 MP 的主动附加战技；精灵施加异常，由主角命中触发元素反应 |
-| **Deep Skill & Affix Matrix** | 3 大基础职业（剑士 / 游侠 / 法师）× 60 技能（48 专属 + 12 通用）× 120 技能变异 + 12 类武器招式 + 词条锻造与套装 BD |
-| **Visual & Camera Spec** | 3D 台地地形 + 清晰剪影角色贴片，支持自由旋转斜俯视镜头与中键模式切换，重点强化战斗可读性与主视觉聚焦 |
-| **Dual-Engine Prototyping** | 使用 **Godot 4.7** 进行快速 3D 森林环境/光照/空间纵深验证，结合 **Unity Windows Standalone** 推进战斗灰盒、背包、存档与手感原型迭代 |
+### 4. 深度肉鸽流派构筑（GDD V3.7 · 23 章设计总纲）
+- **多维构筑叠加**：规划 3 大基础职业（剑士 / 游侠 / 法师）、60 个技能（48 专属 + 12 通用）与 120 种技能变异分支、12 类武器招式、装备词条洗词锻造与主角遗物系统，每局 8–12 个房间即可拼出截然不同的 BD 流派。
+- **探索与实用体验**：内置可开合小地图与未探索方向指引、屋顶进入自动半透明抖动遮挡穿透、自由旋转/俯视镜头、拍照模式（`P`）、成就与局外成长体系，以及独立的一命/自定义高难挑战规则。
 
 ---
 
-## Prototyping Track
+## 四、技术实现与迭代历程
 
-- **GDD V3.7（23 Chapters）**：已完成核心循环、伤害归属契约、精灵名册、数值词条池、实用系统（训练场 / 崩溃恢复 / 无障碍改键）与验收清单统一修订。
-- **Visual & Combat Workspaces**：已完成森林台地空间纵深实验、水车地标渲染对比，以及战斗灰盒、探索、引导、背包与存档基础模块切片。
+- **渲染与美术管线**：基于 **Unity Windows Standalone** 构建 HD-2D 混合渲染管线（3D 立体低多边形台地地形 + 高对比像素角色贴片 + 动态季节光照/天气粒子 + 建筑物半透明遮挡剔除），并结合 **Godot 4** 辅助森林场景空间与视觉探索。
+- **持续实机迭代**：从早期的战斗灰盒、背包与存档地基，一路迭代至 **v27-polish** 可玩构建版本，先后完成立体角色厚度、极简 HUD 重构、瀑布与洞穴大世界拼接、四季动态气候、光影打磨与双 Boss 部位破坏掉落闭环。
 
 ---
 
 <div align="center">
-  <sub>Maintained by <a href="https://github.com/Mercury-hhn">Mercury</a> · Game Design & 3D Prototyping Showcase</sub>
+  <sub>Maintained by <a href="https://github.com/Mercury-hhn">Mercury</a> · Indie Game Prototype Showcase</sub>
 </div>
