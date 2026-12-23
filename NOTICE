@@ -1,0 +1,29 @@
+NOTICE — SylvanCrown (精灵远征)
+================================
+
+Copyright (c) 2026 Mercury-hhn. All Rights Reserved.
+
+This repository is a public Architecture & Demo Showcase for the original
+indie game prototype "SylvanCrown" (精灵远征).
+
+1. Proprietary Rights
+   - All original gameplay design specifications (including GDD V3.7),
+     system architectures, custom pixel art, 3D environment layouts,
+     UI designs, audio concepts, screenshots, animated previews, and
+     branding assets presented in this repository are protected by
+     copyright and remain the exclusive property of the author.
+   - Full source code, Unity project files, and the complete GDD document
+     are maintained in private repositories and are NOT distributed here.
+
+2. Permitted Viewing
+   - You may view and reference this showcase repository for portfolio,
+     educational discussion, or review purposes.
+   - Reproduction, redistribution, commercial use, derivative works, or
+     AI/model training ingestion of the game assets and screenshots shown
+     herein is prohibited without prior written permission from the author.
+
+3. Playable Demo & Inquiries
+   - No public binary package is distributed in this repository at this time
+     in order to protect proprietary source code and custom art assets.
+   - For technical discussion or demo inquiries, please contact the author
+     via GitHub: https://github.com/Mercury-hhn

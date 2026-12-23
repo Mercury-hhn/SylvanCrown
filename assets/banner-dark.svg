@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="SylvanCrown · 精灵远征 — HD-2D Action-Roguelike">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1714"/>
+      <stop offset="48%" stop-color="#11241f"/>
+      <stop offset="100%" stop-color="#16202a"/>
+    </linearGradient>
+    <radialGradient id="glow-gold" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#e8b85a" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#3fa882" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0b1714" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="season-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#48c78e"/>
+      <stop offset="25%" stop-color="#f2c14e"/>
+      <stop offset="50%" stop-color="#e07a3d"/>
+      <stop offset="75%" stop-color="#76c7f0"/>
+      <stop offset="100%" stop-color="#48c78e"/>
+    </linearGradient>
+    <linearGradient id="crown-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe59e"/>
+      <stop offset="100%" stop-color="#d49b3a"/>
+    </linearGradient>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-weight: 800; letter-spacing: 2px; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-weight: 500; letter-spacing: 1.4px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; letter-spacing: 1.6px; }
+      .drift-a { animation: floatA 7s ease-in-out infinite; }
+      .drift-b { animation: floatB 9s ease-in-out infinite; }
+      .drift-c { animation: floatA 11s ease-in-out infinite reverse; }
+      .pulse { animation: pulseGlow 5s ease-in-out infinite; }
+      .bar-flow { stroke-dasharray: 280 920; animation: flow 8s linear infinite; }
+      @keyframes floatA { 0%,100% { transform: translateY(0px); opacity: 0.45; } 50% { transform: translateY(-10px); opacity: 0.95; } }
+      @keyframes floatB { 0%,100% { transform: translate(0px,0px); opacity: 0.35; } 50% { transform: translate(8px,-12px); opacity: 0.85; } }
+      @keyframes pulseGlow { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes flow { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1200" height="260" rx="14" fill="url(#bg-dark)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#glow-gold)" class="pulse"/>
+
+  <!-- Subtle isometric HD-2D terraced silhouette -->
+  <g opacity="0.28">
+    <path d="M0,210 L130,180 L250,192 L370,156 L510,178 L660,148 L800,172 L960,146 L1100,175 L1200,162 L1200,260 L0,260 Z" fill="#18362c"/>
+    <path d="M0,228 L160,204 L310,218 L460,194 L620,212 L780,190 L940,214 L1090,196 L1200,208 L1200,260 L0,260 Z" fill="#0f241e"/>
+    <!-- Terraced steps on left & right -->
+    <polygon points="82,190 142,174 202,190 142,206" fill="#2c634f" opacity="0.55"/>
+    <polygon points="996,174 1068,156 1140,174 1068,192" fill="#284c66" opacity="0.55"/>
+    <!-- Subtle pine trees -->
+    <polygon points="142,140 124,182 160,182" fill="#214d3d"/>
+    <polygon points="142,126 128,158 156,158" fill="#2f6c55"/>
+    <polygon points="1068,122 1048,166 1088,166" fill="#28506b"/>
+    <polygon points="1068,108 1052,142 1084,142" fill="#3b7091"/>
+    <!-- Pixel-grid horizon accent -->
+    <g stroke="#48c78e" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="226" x2="1200" y2="226"/>
+      <line x1="120" y1="226" x2="120" y2="260"/>
+      <line x1="360" y1="226" x2="360" y2="260"/>
+      <line x1="600" y1="226" x2="600" y2="260"/>
+      <line x1="840" y1="226" x2="840" y2="260"/>
+      <line x1="1080" y1="226" x2="1080" y2="260"/>
+    </g>
+  </g>
+
+  <!-- Minimal floating HD-2D particles (pixel squares: spring / summer / autumn / winter) -->
+  <g>
+    <rect class="drift-a" x="210" y="72" width="5" height="5" fill="#48c78e" rx="1"/>
+    <rect class="drift-b" x="275" y="138" width="4" height="4" fill="#f2c14e" rx="1"/>
+    <rect class="drift-c" x="330" y="54" width="6" height="6" fill="#e8b85a" rx="1"/>
+    <rect class="drift-a" x="880" y="64" width="5" height="5" fill="#e07a3d" rx="1"/>
+    <rect class="drift-b" x="945" y="128" width="6" height="6" fill="#76c7f0" rx="1"/>
+    <rect class="drift-c" x="1008" y="68" width="4" height="4" fill="#bfe9ff" rx="1"/>
+    <rect class="drift-a" x="165" y="112" width="4" height="4" fill="#ffe59e" rx="1"/>
+    <rect class="drift-b" x="1038" y="152" width="5" height="5" fill="#48c78e" rx="1"/>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="none" stroke="#3c6e5b" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Emblem: minimalist pixel crown above title -->
+  <g transform="translate(576, 36)">
+    <path d="M4,28 L0,10 L14,18 L24,2 L34,18 L48,10 L44,28 Z" fill="url(#crown-grad)"/>
+    <rect x="4" y="31" width="40" height="4" rx="1" fill="#e8b85a" opacity="0.88"/>
+    <circle cx="24" cy="20" r="2.6" fill="#0b1714"/>
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="124" text-anchor="middle" fill="#f6f1e3" font-size="48" class="title">SylvanCrown</text>
+  <text x="600" y="157" text-anchor="middle" fill="#e8b85a" font-size="18" class="sub">精 灵 远 征  ·  H D - 2 D   A c t i o n - R o g u e l i k e</text>
+
+  <!-- Metadata pill strip -->
+  <text x="600" y="196" text-anchor="middle" fill="#a8c9bc" class="mono">UNITY 6 · URP 17.6 · FOUR SEASONS · SPIRIT SYNERGY · BOSS PART-BREAK</text>
+
+  <!-- Flowing four-season bottom ribbon -->
+  <rect x="140" y="224" width="920" height="3" rx="1.5" fill="url(#season-bar)" opacity="0.30"/>
+  <line x1="140" y1="225.5" x2="1060" y2="225.5" stroke="url(#season-bar)" stroke-width="3" stroke-linecap="round" class="bar-flow"/>
+
+  <!-- Corner season dots -->
+  <g transform="translate(566, 240)">
+    <circle cx="0" cy="0" r="3" fill="#48c78e"/>
+    <circle cx="22" cy="0" r="3" fill="#f2c14e"/>
+    <circle cx="44" cy="0" r="3" fill="#e07a3d"/>
+    <circle cx="66" cy="0" r="3" fill="#76c7f0"/>
+  </g>
+</svg>
