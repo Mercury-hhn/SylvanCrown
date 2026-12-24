@@ -86,7 +86,6 @@ flowchart LR
 
 - **Unity 6 and URP 17.6:** C#, uGUI, triplanar terrain, volumetric pixel billboards and screen-space Bayer Dither.
 - **Modularity:** separate combat, rewards, inventory, persistence, guidance and HUD domains.
-- **Development snapshot:** the private v27 commit `5c91732` records 40 assemblies, 881 C# files, 19 shaders and 641 PlayMode test cases. These figures cannot be reproduced from the public showcase alone.
 
 ## Access and copyright
 
