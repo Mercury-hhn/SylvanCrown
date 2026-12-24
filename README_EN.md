@@ -1,23 +1,39 @@
-# SylvanCrown
+<p align="center">
+  <a href="assets/social-preview.png"><img src="assets/social-preview.png" alt="SylvanCrown: HD-2D Action-Roguelike" width="100%" /></a>
+</p>
 
-**An original single-player HD-2D action roguelike.** Explore forests, caves and volcanic biomes, fight alongside spirits, and break boss parts to change the encounter.
+<p align="center"><strong>An HD-2D action roguelike of elemental spirits and breakable bosses.</strong></p>
 
-[简体中文](README.md) · English
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity_6-URP_17.6-18181B?style=flat-square" alt="Unity 6" />
+  <img src="https://img.shields.io/badge/Prototype-v27-2563EB?style=flat-square" alt="Prototype" />
+  <img src="https://img.shields.io/badge/Art-HD--2D-059669?style=flat-square" alt="Art" />
+  <a href="NOTICE"><img src="https://img.shields.io/badge/Copyright-All_Rights_Reserved-B45309?style=flat-square" alt="Copyright" /></a>
+</p>
 
-![Unity 6](https://img.shields.io/badge/Unity_6-URP_17.6-18181B?style=flat-square&logo=unity)
-![Prototype](https://img.shields.io/badge/Prototype-v27-2563EB?style=flat-square)
-![HD-2D](https://img.shields.io/badge/Art-HD--2D-059669?style=flat-square)
-[![Copyright](https://img.shields.io/badge/Copyright-All_Rights_Reserved-B45309?style=flat-square)](NOTICE)
+<p align="center">
+  <a href="README.md">简体中文</a> ·
+  English ·
+  <a href="#gameplay-demo">Gameplay</a> ·
+  <a href="#core-mechanics">Mechanics</a> ·
+  <a href="#engineering-design">Engineering</a>
+</p>
 
-> **Public architecture and demo showcase.** This repository contains gameplay captures and technical documentation. The full Unity source, raw art, and downloadable playable build are not public.
+> **Public demo and architecture showcase.** The full Unity project, raw art and playable binary are not public.
 
-[Gameplay demo](#gameplay-demo) · [Core mechanics](#core-mechanics) · [Engineering design](#engineering-design) · [Access and copyright](#access-and-copyright)
+---
 
 ## Gameplay demo
 
 [![Boss encounter: dodge, combo, stagger and part breaking](assets/demo-combat-partbreak.webp)](assets/demo-combat-partbreak.webp)
 
 Evade attacks, chain skills, break the stagger gauge, and shatter the Resonance Crown to drop forge material and weaken related boss attacks. Click to open the original animation.
+
+### Four seasons, one world
+
+<p align="center">
+  <a href="assets/02-four-seasons-waterfall.webp"><img src="assets/02-four-seasons-waterfall.webp" alt="Four-season waterfall corridor" width="100%" /></a>
+</p>
 
 <details>
 <summary>Live seasons, weather and roof cutout animation</summary>

@@ -1,23 +1,39 @@
-# SylvanCrown · 精灵远征
+<p align="center">
+  <a href="assets/social-preview.png"><img src="assets/social-preview.png" alt="SylvanCrown 精灵远征 · 原创 HD-2D 动作肉鸽" width="100%" /></a>
+</p>
 
-**原创 HD-2D 单机动作肉鸽游戏。** 在四季变化的森林、洞穴与火山中探索，与精灵协同，并通过击破 Boss 部位改变战局。
+<p align="center"><strong>一款关于精灵协同、动态四季与 Boss 部位破坏的 HD-2D 动作肉鸽。</strong></p>
 
-简体中文 · [English](README_EN.md)
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity_6-URP_17.6-18181B?style=flat-square" alt="Unity 6" />
+  <img src="https://img.shields.io/badge/Prototype-v27-2563EB?style=flat-square" alt="Prototype" />
+  <img src="https://img.shields.io/badge/Art-HD--2D-059669?style=flat-square" alt="Art" />
+  <a href="NOTICE"><img src="https://img.shields.io/badge/Copyright-All_Rights_Reserved-B45309?style=flat-square" alt="Copyright" /></a>
+</p>
 
-![Unity 6](https://img.shields.io/badge/Unity_6-URP_17.6-18181B?style=flat-square&logo=unity)
-![Prototype](https://img.shields.io/badge/Prototype-v27-2563EB?style=flat-square)
-![HD-2D](https://img.shields.io/badge/Art-HD--2D-059669?style=flat-square)
-[![Copyright](https://img.shields.io/badge/Copyright-All_Rights_Reserved-B45309?style=flat-square)](NOTICE)
+<p align="center">
+  简体中文 ·
+  <a href="README_EN.md">English</a> ·
+  <a href="#实机演示">实机演示</a> ·
+  <a href="#核心玩法">玩法</a> ·
+  <a href="#工程设计">工程设计</a>
+</p>
 
-> **公开演示与架构展示仓库。** 这里提供实际游戏录像、截图及技术解读；完整 Unity 源码、美术源文件和试玩包暂未公开。
+> **公开演示与架构展示仓库。** 完整 Unity 工程、美术源文件及试玩包暂未公开。
 
-[实机演示](#实机演示) · [核心玩法](#核心玩法) · [工程设计](#工程设计) · [体验与版权](#体验与版权)
+---
 
 ## 实机演示
 
 [![Boss 战实机：闪避、连招、破韧与部位破坏](assets/demo-combat-partbreak.webp)](assets/demo-combat-partbreak.webp)
 
 **战斗循环**：走位闪避 → 连招与技能 → 破韧失衡 → 共鸣晶冠击破，掉落锻造素材并削弱 Boss 对应招式。点击可查看原始动图。
+
+### 四季与动态环境
+
+<p align="center">
+  <a href="assets/02-four-seasons-waterfall.webp"><img src="assets/02-four-seasons-waterfall.webp" alt="瀑布回廊四季光照与天气" width="100%" /></a>
+</p>
 
 <details>
 <summary>四季光照、天气与屋顶遮挡演示（动态）</summary>
